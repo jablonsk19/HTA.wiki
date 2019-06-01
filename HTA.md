@@ -1,4 +1,4 @@
-Welcome to the HTA!
+Welcome to HTA!
 
 What do you want to do?
 
